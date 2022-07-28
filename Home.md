@@ -1,16 +1,17 @@
 Welcome to the Translating_fractions_from_10_ss_in_2_ss wiki!
-Назначение
-Программный продукт реализует подсчет количества e-mail адресов в тексте и формирования списка уникальных е-mail-ов. Один из примеров использования - создание списка e-mail-ов для рассылки.
+# Назначение
+
+Программный продукт реализует перевод дробных десятичных чисел из десятичной системы счисления в двоичную. 
 
 Цель проекта: демонстрации знаний и умений по дисциплине "Групповая динамика".
 
-Программная система распростроняется под [MIT лицензией](https://choosealicense.com/licenses/mit/).
+Программная система распространяется под [MIT лицензией](https://choosealicense.com/licenses/mit/).
 
 Поддержка и разработка продукта закончится после завершения курса "Групповая динамика".
 
-Разработка
-Данная программа разрабатывается на языке C# c использованием .NET Framework 4.7.2 в среде разработки Visual Studio 2022.
+# Разработка
+Данная программа разрабатывается на языке C# c использованием .NET Framework 4.7.2 в среде разработки Visual Studio 2019.
 
-Документы
+# Документы
 [Software Requirements Specification](https://docs.google.com/document/d/1H01pNX0bKG1WYN1vxkwq-X4X_NClfQPb/edit?usp=sharing&ouid=105700039097874957304&rtpof=true&sd=true);
 [Questions List](https://docs.google.com/document/d/1cOeAolBlWFt2QM4JGGxaw5kp6Re7bkPZ/edit?usp=sharing&ouid=105700039097874957304&rtpof=true&sd=true).
