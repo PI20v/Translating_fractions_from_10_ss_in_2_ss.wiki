@@ -13,5 +13,5 @@ Welcome to the Translating_fractions_from_10_ss_in_2_ss wiki!
 Данная программа разрабатывается на языке C# c использованием .NET Framework 4.7.2 в среде разработки Visual Studio 2019.
 
 # Документы
-* [Software Requirements Specification](https://docs.google.com/document/d/1H01pNX0bKG1WYN1vxkwq-X4X_NClfQPb/edit?usp=sharing&ouid=105700039097874957304&rtpof=true&sd=true);
-* [Questions List](https://docs.google.com/document/d/1cOeAolBlWFt2QM4JGGxaw5kp6Re7bkPZ/edit?usp=sharing&ouid=105700039097874957304&rtpof=true&sd=true).
+* [Software Requirements Specification](https://github.com/PI20v/Translating_fractions_from_10_ss_in_2_ss/blob/fce75e8c7d3f45fc074744d9968cf138a5802962/Src%20Template.docx);
+* [Questions List](https://github.com/PI20v/Translating_fractions_from_10_ss_in_2_ss/blob/fce75e8c7d3f45fc074744d9968cf138a5802962/Question%20List.docx).
